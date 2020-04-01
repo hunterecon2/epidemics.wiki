@@ -1,1 +1,10 @@
-Nothing here yet
+## Economists on epidemics
+
+## Recent Working Papers and Presentations
+
+- [Pandemics according to HANK](https://www.youtube.com/watch?v=WYisQeoha7U) virtual seminar by Ben Moll with a model of epidemics. [slides](https://benjaminmoll.com/wp-content/uploads/2020/03/HANK_pandemic.pdf)
+
+- James Stock [Data Gaps and the Policy Response..](https://www.nber.org/papers/w26902) NBER WP 26902
+- Andrew Atkeson [What Will Be the Economic Impact of COVID-19 in the US? Rough Estimates of Disease Scenarios](https://www.nber.org/papers/w26867)
+
+- Eichenbaum, Rebelo and Trabandt [The Macroeconomics of Epidemics](https://www.nber.org/papers/w26882)
