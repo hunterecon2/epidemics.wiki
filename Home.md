@@ -1,6 +1,6 @@
 ## The economics of epidemics wiki
 
-A space to share links and ideas on the economics of the Covid19 outbreak. Feel free to edit or add pages.
+Share links and ideas on the economics of the Covid19 outbreak. Feel free to edit or add pages.
 
 ### Other pages
 See list of pages on the right and listed below
