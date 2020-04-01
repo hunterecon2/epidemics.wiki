@@ -9,3 +9,19 @@ https://covidtracking.com/
 
 https://www.worldometers.info/coronavirus/country/us/
 
+Partha's code to read from NYTimes using stata:
+```
+clear all
+set scheme s1color
+
+import delimited using "https://raw.githubusercontent.com/nytimes/covid-19-data/master/us-states.csv", clear
+
+gen sdate = date(date,"YMD")
+format sdate %td
+
+gen lncases = ln(cases)
+gen lndeaths = ln(deaths)
+
+twoway scatter lncases lndeaths sdate if state=="New York"
+
+```
