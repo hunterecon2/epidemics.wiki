@@ -1,6 +1,10 @@
-Welcome to the epidemics wiki!
+## The economics of epidemics wiki
 
-More to come.. In the meantime some interesting links:
+A space to share links and ideas on the economics of the Covid19 outbreak. Feel free to edit or add pages.
 
-- Links to [[Economics Models with Epidemics|Econ Models]] 
-- python web app of [SIR model](https://ricardian.herokuapp.com/voila/render/epidemic/SIRmodel.ipynb) by Jonathan. Code in our repo [here](https://github.com/hunterecon2/epidemics/blob/master/notebooks/SIRmodel.ipynb)
+### Other pages
+See list of pages on the right and listed below
+- Jump to [[Economics Models with Epidemics|Econ Models]] page
+
+#### Code and Misc
+- The [SIR model](https://ricardian.herokuapp.com/voila/render/epidemic/SIRmodel.ipynb). Link to a simple python webapp written by Jonathan. Notebook in our repo [here](https://github.com/hunterecon2/epidemics/blob/master/notebooks/SIRmodel.ipynb)
