@@ -1,8 +1,5 @@
 ## Economists on epidemics
 
-
-https://sites.google.com/umn.edu/econhelp-workinggroup/home
-
 - [HELP! (HEaLth and Pandemics) Econ Working Group](https://sites.google.com/umn.edu/econhelp-workinggroup/home) has links to webinars and papers.
 
 
