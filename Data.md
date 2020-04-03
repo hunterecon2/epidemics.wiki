@@ -9,6 +9,8 @@ https://covidtracking.com/
 
 https://www.worldometers.info/coronavirus/country/us/
 
+https://github.com/emily-crawford/covid19-facemask-study
+
 Partha's code to read from NYTimes using stata:
 ```
 clear all
