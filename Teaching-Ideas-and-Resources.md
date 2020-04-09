@@ -1,3 +1,3 @@
 
 - [Health and economics tradeoffs diagram](https://www.core-econ.org/wp-content/uploads/2020/04/The-CORE-Team-Learning-Tool-using-networks-to-understand-COVID-19.pdf) from core-econ model. Graph depiction of tradeoffs, micro-founded by a simple interesting model where infection transmission and economic activity generation are modeled as overlapping networks.
-- [Simulating an epidemic](https://www.youtube.com/watch?v=gxAaO2rsdIs) at 3Blue1Brown (SIR model)
+- [Simulating an epidemic](https://www.youtube.com/watch?v=gxAaO2rsdIs) at 3Blue1Brown (using a probabilistic SIR model)
