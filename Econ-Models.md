@@ -10,8 +10,10 @@
 - James Stock [Data Gaps and the Policy Response..](https://www.nber.org/papers/w26902) NBER WP 26902
 - Andrew Atkeson [What Will Be the Economic Impact of COVID-19 in the US? Rough Estimates of Disease Scenarios](https://www.nber.org/papers/w26867)
 
-- Eichenbaum, Rebelo and Trabandt [The Macroeconomics of Epidemics](https://www.nber.org/papers/w26882)
+- Eichenbaum, Rebelo, and Trabandt [The Macroeconomics of Epidemics](https://www.nber.org/papers/w26882)
 
+- [How many jobs can be done at home?](https://www.nber.org/papers/w26948)
+
+### Other
 - https://www.nber.org/papers/w26901
-
 - 
