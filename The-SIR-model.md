@@ -1,5 +1,6 @@
-## Code for Simulation
+## Explanations and Code for Simulation
+- [Epidemic Models](http://www.stat.cmu.edu/~cshalizi/dm/20/lectures/special/epidemics.html) online slide lecture on probabilistic SIR model and extensions. 
+- The [SIR model] Jonathan and Matt's (https://github.com/hunterecon2/epidemics/blob/master/notebooks). You can run the first one interactively [here](https://ricardian.herokuapp.com/voila/render/epidemic)
 
-- The [SIR model](https://ricardian.herokuapp.com/voila/render/epidemic/SIRmodel.ipynb). Link to a simple python webapp written by Jonathan. Notebook in our repo [here](https://github.com/hunterecon2/epidemics/blob/master/notebooks/SIRmodel.ipynb)
 -  The [SEIR model](https://mybinder.org/v2/gh/simonmongey/BHM_Covid_Testing/master?filepath=BHM_Covid_Testing.ipynb) replicates Figure 6 in Berger, Herkenhoff, Mongey (2020)  [An SEIR infectious disease model with testing and conditional quarantine](https://www.nber.org/papers/w26901). Jupyter notebook running in the cloud.
 - A simple [SIR model](https://github.com/p-j-r/covid-19/blob/master/SIR_model_India.py) on the spread of the covid-19, based on age structure & social contact details. Tested using data in India, can be modified for any other country. Also check out the [lattice-based](https://github.com/p-j-r/covid-19/blob/master/corona_walk) spatial model which can be used to identify and isolate hotspots.
