@@ -4,4 +4,4 @@
 
 -  The [SEIR model](https://mybinder.org/v2/gh/simonmongey/BHM_Covid_Testing/master?filepath=BHM_Covid_Testing.ipynb) replicates Figure 6 in Berger, Herkenhoff, Mongey (2020)  [An SEIR infectious disease model with testing and conditional quarantine](https://www.nber.org/papers/w26901). Jupyter notebook running in the cloud.
 - A simple [SIR model](https://github.com/p-j-r/covid-19/blob/master/SIR_model_India.py) on the spread of the covid-19, based on age structure & social contact details. Tested using data in India, can be modified for any other country. Also check out the [lattice-based](https://github.com/p-j-r/covid-19/blob/master/corona_walk) spatial model which can be used to identify and isolate hotspots.
-- SIR on a network.  [NDlib](https://ndlib.readthedocs.io/en/latest/reference/models/epidemics/SIR.html) is a python library for simulating along a network.
+- SIR on a network.  [NDlib](https://ndlib.readthedocs.io/en/latest/reference/models/epidemics/SIR.html) is a python library for simulating along a network.  [One paper](https://arxiv.org/pdf/2003.11449.pdf) that applies it to covid.
