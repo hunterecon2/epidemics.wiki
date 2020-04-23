@@ -1,7 +1,7 @@
 ## Coronavirus data sources
 
 - [Covdata package in R](https://kieranhealy.org/blog/archives/2020/04/10/covdata-package/)
-- [covid library in python](https://ahmednafies.github.io/covid/) 
+ 
 
 https://github.com/nytimes/covid-19-data
 
