@@ -16,4 +16,4 @@
 
 ### Other
 - https://www.nber.org/papers/w26901
-- 
+- Human Mobility Restrictions and the Spread of the Novel Coronavirus (2019-nCoV) in China, Hanming Fang, Long Wang, Yang Yang, [NBER Working Paper No. 26906](https://www.nber.org/papers/w26906.pdf)
