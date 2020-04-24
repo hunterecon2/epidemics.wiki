@@ -15,5 +15,5 @@
 - [How many jobs can be done at home?](https://www.nber.org/papers/w26948)
 
 ### Other
-- https://www.nber.org/papers/w26901
+- An SEIR Infectious Disease Model with Testing and Conditional Quarantine by David W. Berger, Kyle F. Herkenhoff, Simon Mongey [NBER Working Paper No. 26901](https://www.nber.org/papers/w26901) 
 - Human Mobility Restrictions and the Spread of the Novel Coronavirus (2019-nCoV) in China, Hanming Fang, Long Wang, Yang Yang, [NBER Working Paper No. 26906](https://www.nber.org/papers/w26906.pdf)
