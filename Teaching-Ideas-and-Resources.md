@@ -6,4 +6,4 @@
 ## Networks
 - Easley et al book [Networks, Crowds, and Markets](https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book.pdf)
 
-- Acemoglu and Ozdaglar 2009 [Networks course at MIT](http://stellar.mit.edu/S/course/6/fa09/6.207J/). Lecture notes at bottom of [this page](https://economics.mit.edu/faculty/acemoglu/courses) [Lecture 8](https://economics.mit.edu/files/4626) is about diffusion through a network. 
+- Acemoglu and Ozdaglar 2009 [Networks course at MIT](https://economics.mit.edu/files/4618). Lecture notes at bottom of [this page](https://economics.mit.edu/faculty/acemoglu/courses) [Lecture 8](https://economics.mit.edu/files/4626) is about diffusion through a network. 
