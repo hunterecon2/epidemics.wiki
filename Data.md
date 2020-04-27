@@ -1,6 +1,6 @@
 ## Coronavirus data sources
 
-- [NYC Health Covid-19 data](https://www1.nyc.gov/site/doh/covid/covid-19-data.page)
+- [NYC Health Covid-19 data](https://www1.nyc.gov/site/doh/covid/covid-19-data.page) [actual data on github](https://github.com/nychealth/coronavirus-data)
 
 - [Covdata package in R](https://kieranhealy.org/blog/archives/2020/04/10/covdata-package/)
  
