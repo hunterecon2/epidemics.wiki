@@ -9,6 +9,7 @@
 - Princeton [Economic Implications of Covid19](https://bcf.princeton.edu/event-directory/covid19/)
 
 ## Recent Working Papers and Presentations
+- Voxeu [vetted and real time papers on Covid19](https://cepr.org/content/covid-economics-vetted-and-real-time-papers-0)
 
 - [Pandemics according to HANK](https://www.youtube.com/watch?v=WYisQeoha7U) virtual seminar by Ben Moll with a model of epidemics. [slides](https://benjaminmoll.com/wp-content/uploads/2020/03/HANK_pandemic.pdf)
 
