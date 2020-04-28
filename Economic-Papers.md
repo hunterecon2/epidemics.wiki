@@ -2,6 +2,7 @@
 
 - [HELP! (HEaLth and Pandemics) Econ Working Group](https://sites.google.com/umn.edu/econhelp-workinggroup/home) has links to webinars and papers.
 
+- World Bank [Development Policy and COVID-19 | eSeminar Series](https://www.worldbank.org/en/research/brief/development-policy-covid-19-eseminar)
 
 ## Recent Working Papers and Presentations
 
