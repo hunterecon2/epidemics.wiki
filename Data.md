@@ -6,6 +6,7 @@
 
 - [NYC dashboard](https://data.beta.nyc/pages/nyc-covid19) Same source provides data by zipcode over time [here](https://data.beta.nyc/dataset/nyc-covid-19-tests-by-zipcode-time-series).
  
+https://data.beta.nyc/  Lots of datasets and dashboards
 
 https://github.com/nytimes/covid-19-data
 
