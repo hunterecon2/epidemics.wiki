@@ -3,6 +3,8 @@
 - [NYC Health Covid-19 data](https://www1.nyc.gov/site/doh/covid/covid-19-data.page) [actual data on github](https://github.com/nychealth/coronavirus-data)
 
 - [Covdata package in R](https://kieranhealy.org/blog/archives/2020/04/10/covdata-package/)
+
+- [NYC dashboard](https://data.beta.nyc/pages/nyc-covid19) Same source provides data by zipcode over time [here](https://data.beta.nyc/dataset/nyc-covid-19-tests-by-zipcode-time-series).
  
 
 https://github.com/nytimes/covid-19-data
