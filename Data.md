@@ -2,7 +2,7 @@
 
 - [NYC Health Covid-19 data](https://www1.nyc.gov/site/doh/covid/covid-19-data.page) [actual data on github](https://github.com/nychealth/coronavirus-data)
 
-- [Googel mobility data](https://www.google.com/covid19/mobility/)
+- [Google mobility data](https://www.google.com/covid19/mobility/)
 
 - [Covdata package in R](https://kieranhealy.org/blog/archives/2020/04/10/covdata-package/)
 
